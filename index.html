@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>J.A.R.V.I.S. · Assistente personale</title>
+  <meta name="description" content="J.A.R.V.I.S. è un assistente vocale personale che gira in locale sul computer del suo proprietario.">
+  <style>
+    :root { --bg: #080301; --fg: #fff7ed; --dim: rgba(255,230,210,.72); --accent: #ff7a2f; --line: rgba(255,145,77,.25); }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 20px 72px; }
+    .mark { width: 54px; height: 54px; border-radius: 50%; border: 2px solid var(--accent); border-right-color: transparent; box-shadow: 0 0 30px rgba(255,122,47,.4); margin-bottom: 22px; }
+    h1 { font-weight: 600; letter-spacing: .3em; font-size: 26px; margin: 0 0 6px; }
+    .sub { color: var(--accent); letter-spacing: .14em; font-size: 12px; font-weight: 600; margin-bottom: 32px; }
+    h2 { font-size: 18px; margin: 34px 0 8px; }
+    p, li { color: var(--dim); }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    .card { border: 1px solid var(--line); border-radius: 18px; padding: 18px 22px; background: rgba(28,12,5,.7); margin-top: 26px; }
+    footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); }
+  </style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true"></div>
+  <h1>J.A.R.V.I.S.</h1>
+  <div class="sub">ASSISTENTE PERSONALE · USO PRIVATO</div>
+
+  <p>J.A.R.V.I.S. è un assistente vocale personale che funziona <b>in locale</b>, sul computer del suo proprietario, dentro una pagina del browser. Non è un servizio online e non ha utenti esterni: ogni installazione è usata solo da chi l'ha installata.</p>
+
+  <h2>Cosa fa</h2>
+  <ul>
+    <li>Risponde a voce alle domande e gestisce l'agenda.</li>
+    <li>Mostra il meteo, il calendario e i messaggi in un pannello olografico.</li>
+    <li>Se il proprietario lo collega al proprio account Gmail, mostra le email recenti e permette di segnarle come lette, archiviarle, spostarle o cestinarle, e di preparare bozze di risposta.</li>
+  </ul>
+
+  <div class="card">
+    <h2 style="margin-top:0">Uso dei dati Gmail</h2>
+    <p>L'accesso a Gmail avviene con l'autorizzazione OAuth di Google e solo dopo il consenso esplicito del proprietario. Le email vengono lette e modificate soltanto sul suo computer e solo per mostrargliele e gestirle su sua richiesta. Nessun dato viene venduto, condiviso con terzi o usato per pubblicità.</p>
+    <p>Dettagli completi nell'<a href="privacy.html">informativa sulla privacy</a>.</p>
+  </div>
+
+  <footer>
+    <a href="privacy.html">Informativa sulla privacy</a> · J.A.R.V.I.S. è software open source con licenza MIT.
+  </footer>
+</main>
+</body>
+</html>

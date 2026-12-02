@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>J.A.R.V.I.S. · Informativa sulla privacy</title>
+  <style>
+    :root { --bg: #080301; --fg: #fff7ed; --dim: rgba(255,230,210,.75); --accent: #ff7a2f; --line: rgba(255,145,77,.25); }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 "Segoe UI", system-ui, -apple-system, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    h1 { font-weight: 600; font-size: 26px; margin: 0 0 4px; }
+    .upd { color: var(--accent); font-size: 13px; margin-bottom: 30px; }
+    h2 { font-size: 17px; margin: 30px 0 6px; }
+    p, li { color: var(--dim); }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    code { color: #ffb27a; }
+    footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Informativa sulla privacy</h1>
+  <div class="upd">J.A.R.V.I.S. · ultimo aggiornamento: 2 dicembre 2026</div>
+
+  <h2>1. Chi siamo</h2>
+  <p>J.A.R.V.I.S. («l'app») è un assistente personale che gira esclusivamente sul computer del suo proprietario. Non esiste un server centrale gestito da terzi: l'app è installata e usata da una sola persona, che è anche il titolare dei propri dati.</p>
+
+  <h2>2. Quali dati Google utilizza l'app</h2>
+  <p>Se il proprietario sceglie di collegare il proprio account Gmail, l'app richiede tramite OAuth 2.0 questi permessi:</p>
+  <ul>
+    <li><code>gmail.modify</code>: leggere i metadati e l'anteprima delle email recenti (mittente, oggetto, data, estratto, etichette) e modificarle su richiesta (segna come letta/non letta, archivia, sposta in un'etichetta, metti la stella, cestina);</li>
+    <li><code>gmail.compose</code>: creare bozze di risposta quando il proprietario lo chiede.</li>
+  </ul>
+  <p>L'app non invia email in autonomia e non accede ad altri servizi Google.</p>
+
+  <h2>3. Come vengono usati i dati</h2>
+  <ul>
+    <li>Per mostrare le email recenti nel pannello dell'app e permettere di gestirle.</li>
+    <li>Per rispondere alle domande del proprietario sulla sua posta (per esempio «riassumi le email di oggi»). In questo caso un breve estratto (mittente e oggetto) può essere inviato al servizio di intelligenza artificiale che il proprietario ha configurato, solo per generare la risposta richiesta.</li>
+  </ul>
+  <p>I dati non vengono venduti, non vengono usati per pubblicità, non vengono condivisi con terzi se non come descritto sopra e non vengono usati per addestrare modelli di intelligenza artificiale generici.</p>
+
+  <h2>4. Dove sono conservati</h2>
+  <p>Token di accesso e copia delle email recenti restano solo sul computer del proprietario, nella cartella <code>data/</code> dell'app. Non vengono caricati su server dell'app (che non esistono).</p>
+
+  <h2>5. Revoca e cancellazione</h2>
+  <ul>
+    <li>Dall'app: pannello Gmail → «Account» → «Scollega», che revoca l'accesso anche presso Google e cancella i token locali.</li>
+    <li>Da Google, in qualsiasi momento: <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+    <li>Eliminando la cartella <code>data/</code> si cancellano tutti i dati locali dell'app.</li>
+  </ul>
+
+  <h2>6. Conformità alle norme Google</h2>
+  <p>L'uso e il trasferimento delle informazioni ricevute dalle API di Google rispettano le <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Norme relative ai dati utente dei servizi API di Google</a>, inclusi i requisiti di Uso limitato (Limited Use).</p>
+
+  <h2>7. Contatti</h2>
+  <p>Per domande su questa informativa si può usare l'indirizzo di assistenza indicato nella schermata di consenso Google dell'app.</p>
+
+  <footer><a href="index.html">← Home</a></footer>
+</main>
+</body>
+</html>
